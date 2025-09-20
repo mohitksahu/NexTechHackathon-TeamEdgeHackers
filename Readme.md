@@ -23,27 +23,6 @@ MIL SHIELD is an intelligent cybersecurity platform designed specifically for Ar
 - **Secure Communication**: Built for classified network environments
 - **Threat Intelligence**: Advanced pattern recognition for emerging cyber threats
 
-## 🏗️ System Architecture
-
-```mermaid
-graph TB
-    A[Network Traffic] --> B[Data Preprocessor]
-    B --> C[Random Forest Classifier]
-    B --> D[Autoencoder Anomaly Detector]
-    C --> E[Policy Engine]
-    D --> E
-    E --> F[LLM Decision Agent]
-    F --> G[Action Dispatcher]
-    G --> H[Response Actions]
-    
-    I[Streamlit Dashboard] --> J[Visualization Engine]
-    K[Attack Simulator] --> L[Camera Interface]
-    
-    style F fill:#ff9999
-    style G fill:#99ccff
-    style I fill:#99ff99
-```
-
 ## 📁 Project Structure
 
 ```
