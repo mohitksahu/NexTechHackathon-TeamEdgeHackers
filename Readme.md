@@ -143,16 +143,16 @@ python stream.py  # Start webcam streaming
 
 ## 🎮 Usage Examples
 
-### 📊 Streamlit Dashboard
+### 📊 CyberAttack Dashboard
 
 The interactive dashboard provides real-time monitoring capabilities:
 
-1. **Upload Network Logs**: CSV files with network traffic data
+1. **Download Network Logs**: CSV files with network traffic data
 2. **Real-time Analysis**: Live threat detection with ML models
 3. **Visualization**: Interactive charts and attack pattern analysis
 4. **Alert System**: Immediate notifications for detected threats
 
-![Dashboard Preview](modelTraining/visualization/model_comparison.png)
+![Dashboard Preview](attack\dashboard-photos\dashboard.png)
 
 ### 🤖 LLM Decision Engine
 
