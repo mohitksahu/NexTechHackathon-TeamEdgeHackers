@@ -1,0 +1,13 @@
+# Core ML libraries
+scikit-learn==1.5.1
+tensorflow==2.17.0
+keras==3.5.0
+numpy==1.26.4
+pandas==2.2.2
+
+# Visualization (for evaluations if needed)
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Utilities
+joblib==1.4.2

@@ -1,0 +1,6 @@
+# Simple logging config (informational)
+level: INFO
+format: "[%(asctime)s] %(levelname)s - %(name)s - %(message)s"
+rotate: false
+max_bytes: 10485760
+backup_count: 5

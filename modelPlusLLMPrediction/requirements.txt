@@ -1,0 +1,23 @@
+# Core dependencies
+pyyaml
+numpy
+pandas
+scikit-learn
+
+# Deep learning and LLM support
+torch
+transformers
+accelerate
+bitsandbytes
+
+# For local LLM inference
+llama-cpp-python
+
+# Utility libraries
+requests
+tqdm
+datasets
+
+# Development and testing
+pytest
+pytest-cov

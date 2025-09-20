@@ -1,0 +1,17 @@
+# RF / AE thresholds and simple policy settings
+# Confidence values are expected 0.0 - 1.0
+
+# Random Forest thresholds
+rf_block_confidence: 0.95
+rf_quarantine_confidence: 0.70
+
+# Autoencoder thresholds
+ae_block_score: 0.85
+ae_quarantine_score: 0.40
+
+# Failed login heuristic
+failed_login_window_minutes: 10
+failed_login_threshold: 10
+
+# Misc
+escalation_on_unknown_action: true
